@@ -2,7 +2,7 @@
 <title>dyson HS09</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" media="print" onload="this.media='all'">
 <style id="mainstyle">
 /* Layout: sticky toolbar, then a responsive grid of order cards; each card lists 6 parts with a 3-way toggle. */
 :root{
@@ -3113,4 +3113,5 @@ showLock(false);
 })();
 </script>
 
+<script>if('serviceWorker' in navigator&&window.isSecureContext){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>{const check=()=>r.update().catch(()=>{});window.addEventListener('online',check);document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});setInterval(check,60000);}).catch(()=>{});}</script>
 </body></html>
