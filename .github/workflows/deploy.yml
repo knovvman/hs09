@@ -17,6 +17,8 @@ jobs:
       - name: Prepare offline release
         run: |
           sed -i "s/__DEPLOY_VERSION__/$GITHUB_SHA/g" sw.js
+          printf '{"version":"%s"}\n' "$GITHUB_SHA" > offline-version.json
+          node --check offline-status.js
           node --check sw.js
       - name: Deploy to Firebase Hosting
         env:

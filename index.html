@@ -3113,5 +3113,5 @@ showLock(false);
 })();
 </script>
 
-<script>if('serviceWorker' in navigator&&window.isSecureContext){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>{const check=()=>r.update().catch(()=>{});window.addEventListener('online',check);document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});setInterval(check,60000);}).catch(()=>{});}</script>
+<script src="./offline-status.js" defer></script>
 </body></html>
